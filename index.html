@@ -353,6 +353,39 @@ table.compare .mark svg{width:19px;height:19px}
     font-weight:800;text-decoration:none;border-radius:999px;min-height:54px;box-shadow:0 14px 34px rgba(245,168,0,.4)}
   body{padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 96px)}
 }
+
+/* Ajustes mobile */
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  select,input[type=text],input[type=tel]{font-size:16px;min-height:54px}
+  .seg button{min-height:54px;font-size:.95rem}
+  input[type=range]{height:44px}
+  .btn{width:100%;min-height:56px}
+  .hero .btn,.center-cta .btn{width:100%}
+  .hero h1{font-size:2rem}
+  .hero p{font-size:1.02rem}
+  .hero-checks{gap:12px 18px;font-size:.9rem}
+  .rating{font-size:.82rem;flex-wrap:wrap}
+  .logo img{height:44px}
+  .logo b{font-size:1.15rem}
+  .topbar{font-size:.8rem}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .stat{padding:20px 12px}
+  .stat b{font-size:1.5rem}
+  .result-main b{font-size:2rem}
+  footer ul a{overflow-wrap:anywhere}
+  .float-bar{bottom:calc(max(env(safe-area-inset-bottom,0px),10px))}
+  [id]{scroll-margin-top:84px}
+}
+@media (max-width:380px){
+  .result-grid{grid-template-columns:1fr}
+  .bill-compare .bc-row{grid-template-columns:84px 1fr 60px;font-size:.85rem}
+  .seg{gap:6px}
+  .seg button{font-size:.88rem;padding:8px 2px}
+  .float-bar a{font-size:.84rem}
+}
 </style>
 </head>
 <body>
